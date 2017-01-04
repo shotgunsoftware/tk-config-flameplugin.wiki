@@ -1,5 +1,10 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.7
+**2017-Jan-04**
+
+Update tk-flame version to 1.8.0
+
 # v0.1.6
 **2016-Dec-19**
 
@@ -78,6 +83,8 @@ Test release
 
 # v0.0.1
 Initial Release.
+
+
 
 
 
