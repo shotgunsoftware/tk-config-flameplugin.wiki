@@ -1,5 +1,10 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.3
+**2020-Nov-04**
+
+Sync with tk-config-default 2 v1.3.15
+
 # v0.7.2
 **2020-Sep-24**
 
@@ -343,6 +348,8 @@ Test release
 
 # v0.0.1
 Initial Release.
+
+
 
 
 
