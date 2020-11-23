@@ -1,5 +1,15 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.4
+**2020-Nov-23**
+
+Sync with tk-multi-publish2 to v2.5.5
+
+*Details:*
+
+Release notes: https://github.com/shotgunsoftware/tk-multi-publish2/wiki/Release-Notes#v255
+
+
 # v0.7.3
 **2020-Nov-04**
 
@@ -348,6 +358,8 @@ Test release
 
 # v0.0.1
 Initial Release.
+
+
 
 
 
