@@ -1,5 +1,10 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.8.0
+**2021-Feb-25**
+
+Update to python 3
+
 # v0.7.5
 **2021-Feb-04**
 
@@ -363,6 +368,8 @@ Test release
 
 # v0.0.1
 Initial Release.
+
+
 
 
 
