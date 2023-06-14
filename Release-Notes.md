@@ -1,5 +1,15 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.1
+**2023-Jun-14**
+
+Update to latest dependencies
+
+*Details:*
+
+Update to latest dependencies
+
+
 # v1.0.0
 **2023-Apr-13**
 
@@ -463,6 +473,8 @@ Test release
 
 # v0.0.1
 Initial Release.
+
+
 
 
 
